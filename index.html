@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kopi Nusantara - Kedai kopi premium dengan cita rasa khas Indonesia. Nikmati berbagai pilihan kopi terbaik dari seluruh nusantara.">
+    <title>Kopi Nusantara | Kedai Kopi Premium Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">☕</span>
+                <span class="logo-text">Kopi Nusantara</span>
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#testimonials">Testimoni</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="coffee-hero.png" alt="Kopi Nusantara" class="hero-bg-img">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <p class="hero-subtitle">✦ EST. 2020 ✦</p>
+            <h1 class="hero-title">Nikmati Kopi<br>Terbaik Nusantara</h1>
+            <p class="hero-desc">Setiap cangkir kami menceritakan kisah perjalanan biji kopi pilihan dari pelosok Indonesia, disangrai dengan penuh cinta dan dedikasi.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Lihat Menu</a>
+                <a href="#about" class="btn btn-outline">Cerita Kami</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll ke bawah</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <img src="coffee-hero.png" alt="Perkebunan Kopi Nusantara" class="about-img">
+                    </div>
+                    <div class="about-badge">
+                        <span class="badge-number">5+</span>
+                        <span class="badge-text">Tahun Pengalaman</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <p class="section-label">Tentang Kami</p>
+                    <h2 class="section-title">Dari Biji Pilihan<br>Hingga Cangkir Anda</h2>
+                    <p class="about-text">Kopi Nusantara lahir dari kecintaan kami terhadap kopi Indonesia. Kami bekerja langsung dengan petani kopi lokal di berbagai daerah, mulai dari dataran tinggi Gayo hingga lereng Gunung Ijen.</p>
+                    <p class="about-text">Setiap biji kopi yang kami gunakan dipilih secara teliti dan disangrai dengan metode khusus untuk menghasilkan cita rasa yang sempurna.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Varian Kopi</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10K+</span>
+                            <span class="stat-label">Pelanggan</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">8</span>
+                            <span class="stat-label">Daerah Asal</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🫘</div>
+                    <h3>Biji Premium</h3>
+                    <p>Biji kopi terpilih langsung dari petani terbaik Indonesia</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Fresh Roasted</h3>
+                    <p>Disangrai segar setiap hari untuk menjaga kualitas rasa</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Latte Art</h3>
+                    <p>Dibuat oleh barista berpengalaman dengan sentuhan seni</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Sustainable</h3>
+                    <p>Mendukung pertanian berkelanjutan dan petani lokal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <p class="section-label center">Menu Kami</p>
+            <h2 class="section-title center">Pilihan Kopi Spesial</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="espresso">Espresso</button>
+                <button class="tab-btn" data-tab="manual">Manual Brew</button>
+                <button class="tab-btn" data-tab="signature">Signature</button>
+                <button class="tab-btn" data-tab="nonkopi">Non-Kopi</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Espresso -->
+                <div class="menu-card" data-category="espresso">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #3e2723, #5d4037);">
+                        <span class="menu-emoji">☕</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Espresso</h3>
+                            <span class="menu-price">Rp 22.000</span>
+                        </div>
+                        <p>Shot espresso murni dengan crema sempurna</p>
+                        <span class="menu-tag">Klasik</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="espresso">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #4e342e, #6d4c41);">
+                        <span class="menu-emoji">🥛</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Cappuccino</h3>
+                            <span class="menu-price">Rp 32.000</span>
+                        </div>
+                        <p>Espresso dengan susu steamed dan foam lembut</p>
+                        <span class="menu-tag">Favorit</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="espresso">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #3e2723, #795548);">
+                        <span class="menu-emoji">🍫</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Café Mocha</h3>
+                            <span class="menu-price">Rp 35.000</span>
+                        </div>
+                        <p>Perpaduan espresso, cokelat dan susu yang harmonis</p>
+                        <span class="menu-tag">Sweet</span>
+                    </div>
+                </div>
+                <!-- Manual Brew -->
+                <div class="menu-card" data-category="manual" style="display:none;">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #33691e, #558b2f);">
+                        <span class="menu-emoji">🫖</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>V60 Gayo</h3>
+                            <span class="menu-price">Rp 28.000</span>
+                        </div>
+                        <p>Pour over V60 dengan biji kopi Gayo Aceh</p>
+                        <span class="menu-tag">Origin</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="manual" style="display:none;">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #1b5e20, #4caf50);">
+                        <span class="menu-emoji">🍵</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Tubruk Toraja</h3>
+                            <span class="menu-price">Rp 25.000</span>
+                        </div>
+                        <p>Kopi tubruk tradisional dari biji Toraja</p>
+                        <span class="menu-tag">Tradisional</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="manual" style="display:none;">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #2e7d32, #66bb6a);">
+                        <span class="menu-emoji">☕</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Chemex Flores</h3>
+                            <span class="menu-price">Rp 30.000</span>
+                        </div>
+                        <p>Chemex brew dari biji Bajawa, Flores NTT</p>
+                        <span class="menu-tag">Premium</span>
+                    </div>
+                </div>
+                <!-- Signature -->
+                <div class="menu-card" data-category="signature" style="display:none;">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #e65100, #ff8f00);">
+                        <span class="menu-emoji">🍯</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Kopi Aren</h3>
+                            <span class="menu-price">Rp 30.000</span>
+                        </div>
+                        <p>Espresso dengan gula aren dan susu segar</p>
+                        <span class="menu-tag">Best Seller</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="signature" style="display:none;">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #bf360c, #e64a19);">
+                        <span class="menu-emoji">🥥</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Kopi Kelapa</h3>
+                            <span class="menu-price">Rp 33.000</span>
+                        </div>
+                        <p>Es kopi susu dengan santan kelapa segar</p>
+                        <span class="menu-tag">Unik</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="signature" style="display:none;">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #d84315, #ff7043);">
+                        <span class="menu-emoji">🍋</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Espresso Tonic</h3>
+                            <span class="menu-price">Rp 35.000</span>
+                        </div>
+                        <p>Espresso dingin dengan tonic water segar</p>
+                        <span class="menu-tag">Refreshing</span>
+                    </div>
+                </div>
+                <!-- Non-Kopi -->
+                <div class="menu-card" data-category="nonkopi" style="display:none;">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #00695c, #26a69a);">
+                        <span class="menu-emoji">🍵</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Matcha Latte</h3>
+                            <span class="menu-price">Rp 30.000</span>
+                        </div>
+                        <p>Matcha premium Jepang dengan susu segar</p>
+                        <span class="menu-tag">Tea Lover</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="nonkopi" style="display:none;">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #4a148c, #7b1fa2);">
+                        <span class="menu-emoji">🫐</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Berry Smoothie</h3>
+                            <span class="menu-price">Rp 28.000</span>
+                        </div>
+                        <p>Campuran mixed berry segar dan yoghurt</p>
+                        <span class="menu-tag">Healthy</span>
+                    </div>
+                </div>
+                <div class="menu-card" data-category="nonkopi" style="display:none;">
+                    <div class="menu-card-img" style="background: linear-gradient(135deg, #f57f17, #fbc02d);">
+                        <span class="menu-emoji">🍋</span>
+                    </div>
+                    <div class="menu-card-body">
+                        <div class="menu-card-header">
+                            <h3>Lemon Honey</h3>
+                            <span class="menu-price">Rp 25.000</span>
+                        </div>
+                        <p>Lemon segar dengan madu murni pilihan</p>
+                        <span class="menu-tag">Refreshing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <p class="section-label center">Galeri</p>
+            <h2 class="section-title center">Suasana Kedai Kami</h2>
+            <div class="bento-grid">
+                <!-- Row 1-2, Col 1-2: Featured (2×2) -->
+                <div class="bento-item bento-featured" id="bento-interior">
+                    <div class="bento-bg" style="background-image: linear-gradient(135deg, #3e2723 0%, #6d4c41 50%, #8d6e63 100%);"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-icon">☕</span>
+                        <h3 class="bento-label">Interior Cozy</h3>
+                        <p class="bento-desc">Suasana hangat dengan pencahayaan lembut yang nyaman</p>
+                    </div>
+                    <div class="bento-tag">Favorit</div>
+                </div>
+
+                <!-- Row 1, Col 3: Standard -->
+                <div class="bento-item" id="bento-pastry">
+                    <div class="bento-bg" style="background-image: linear-gradient(135deg, #4e342e, #a1887f);"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-icon">🍰</span>
+                        <h3 class="bento-label">Pastry Bar</h3>
+                        <p class="bento-desc">Aneka pastry segar setiap hari</p>
+                    </div>
+                </div>
+
+                <!-- Row 1-2, Col 4: Tall (1×2) -->
+                <div class="bento-item bento-tall" id="bento-garden">
+                    <div class="bento-bg" style="background-image: linear-gradient(180deg, #33691e 0%, #558b2f 40%, #795548 100%);"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-icon">🌿</span>
+                        <h3 class="bento-label">Outdoor Garden</h3>
+                        <p class="bento-desc">Nikmati kopi di taman hijau kami</p>
+                    </div>
+                    <div class="bento-tag">Baru</div>
+                </div>
+
+                <!-- Row 2, Col 3: Standard -->
+                <div class="bento-item" id="bento-beans">
+                    <div class="bento-bg" style="background-image: linear-gradient(135deg, #5d4037, #bcaaa4);"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-icon">🫘</span>
+                        <h3 class="bento-label">Bean Selection</h3>
+                        <p class="bento-desc">Pilihan biji kopi terbaik</p>
+                    </div>
+                </div>
+
+                <!-- Row 3, Col 1-2: Wide (2×1) -->
+                <div class="bento-item bento-wide" id="bento-barista">
+                    <div class="bento-bg" style="background-image: linear-gradient(135deg, #2c1f15, #5d4037, #8d6e63);"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-icon">🎨</span>
+                        <h3 class="bento-label">Barista Corner</h3>
+                        <p class="bento-desc">Seni latte art dari barista profesional kami</p>
+                    </div>
+                </div>
+
+                <!-- Row 3, Col 3: Standard -->
+                <div class="bento-item" id="bento-music">
+                    <div class="bento-bg" style="background-image: linear-gradient(135deg, #6d4c41, #d7ccc8);"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-icon">🎵</span>
+                        <h3 class="bento-label">Live Music</h3>
+                        <p class="bento-desc">Musik akustik setiap weekend</p>
+                    </div>
+                </div>
+
+                <!-- Row 3, Col 4: Standard -->
+                <div class="bento-item" id="bento-roasting">
+                    <div class="bento-bg" style="background-image: linear-gradient(135deg, #bf360c, #e64a19);"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-icon">🔥</span>
+                        <h3 class="bento-label">Roasting Room</h3>
+                        <p class="bento-desc">Proses sangrai biji kopi pilihan</p>
+                    </div>
+                </div>
+
+                <!-- Row 4, Col 1-4: Full width -->
+                <div class="bento-item bento-full" id="bento-workspace">
+                    <div class="bento-bg" style="background-image: linear-gradient(135deg, #1a237e 0%, #283593 40%, #3949ab 100%);"></div>
+                    <div class="bento-overlay"></div>
+                    <div class="bento-content">
+                        <span class="bento-icon">💻</span>
+                        <h3 class="bento-label">Workspace Area</h3>
+                        <p class="bento-desc">Area kerja yang tenang dengan WiFi cepat & colokan di setiap meja</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <p class="section-label center">Testimoni</p>
+            <h2 class="section-title center">Apa Kata Mereka?</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Kopi terbaik yang pernah saya coba! Suasana kedainya juga sangat nyaman untuk bekerja. Kopi Aren-nya juara!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: #e8d5b7;">A</div>
+                        <div>
+                            <h4>Andi Pratama</h4>
+                            <p>Freelancer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Tempatnya aesthetic banget, kopinya juga enak. Saya sering bawa teman-teman ke sini. V60 Gayo-nya wajib dicoba!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: #d4c4a8;">S</div>
+                        <div>
+                            <h4>Siti Rahma</h4>
+                            <p>Content Creator</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Pelayanannya ramah, kopinya konsisten enak. Sudah jadi langganan sejak pertama kali buka. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar" style="background: #c9b896;">B</div>
+                        <div>
+                            <h4>Budi Setiawan</h4>
+                            <p>Mahasiswa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Siap Merasakan Pengalaman<br>Kopi Terbaik?</h2>
+                <p>Kunjungi kedai kami dan temukan kopi favorit Anda. Kami buka setiap hari!</p>
+                <a href="#contact" class="btn btn-primary">Kunjungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <p class="section-label center">Kontak</p>
+            <h2 class="section-title center">Hubungi Kami</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Alamat</h4>
+                            <p>Jl. Kopi Nusantara No. 42<br>Jakarta Selatan, 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Telepon</h4>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@kopinusantara.id</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div>
+                            <h4>Jam Operasional</h4>
+                            <p>Senin - Jumat: 07:00 - 22:00<br>Sabtu - Minggu: 08:00 - 23:00</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subjek</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subjek pesan" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">☕</span>
+                        <span class="logo-text">Kopi Nusantara</span>
+                    </a>
+                    <p>Menyajikan kopi terbaik dari seluruh penjuru nusantara dengan kualitas premium.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">IG</a>
+                        <a href="#" class="social-link" aria-label="Twitter">TW</a>
+                        <a href="#" class="social-link" aria-label="Facebook">FB</a>
+                        <a href="#" class="social-link" aria-label="TikTok">TK</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigasi</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu Populer</h4>
+                    <ul>
+                        <li><a href="#menu">Kopi Aren</a></li>
+                        <li><a href="#menu">V60 Gayo</a></li>
+                        <li><a href="#menu">Cappuccino</a></li>
+                        <li><a href="#menu">Matcha Latte</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Info</h4>
+                    <ul>
+                        <li><a href="#">Karir</a></li>
+                        <li><a href="#">Partnership</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kopi Nusantara. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
